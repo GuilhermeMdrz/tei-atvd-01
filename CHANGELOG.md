@@ -1,0 +1,1 @@
+Alterações do release/1.0
